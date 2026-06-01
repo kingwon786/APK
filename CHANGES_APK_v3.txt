@@ -1,0 +1,17 @@
+APK CLIENT v3
+=============
+
+Scope: Android WebView wrapper only.
+The chat/admin UI is served by the desktop/server Web Access module.
+
+Retained:
+- Server URL entry
+- QR scan for server URL
+- WebView client
+- Android file upload support
+- Back menu: Reload / Change Server URL / Exit
+- GitHub Actions workflow for APK build
+
+Important:
+The requested admin/user web UI fixes are implemented in the server Web Access ZIP.
+Build and run that desktop/server package first, then build this APK.
